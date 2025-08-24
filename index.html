@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Club Roadmap @ GFG BGIEM</title>
+    <!-- Use a simple, clean font for readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-image: radial-gradient(at top, #111827, #030712);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .card {
+            background: rgba(31, 41, 55, 0.6);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(59, 130, 246, 0.4);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border-color: rgba(59, 130, 246, 0.8);
+        }
+
+        .card-header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #3B82F6, transparent);
+        }
+        
+        .phase-title {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200">
+    <div class="container mx-auto p-4 sm:p-8">
+        <!-- Main Header with a more dynamic feel -->
+        <header class="text-center my-12">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight animate-fade-in-down">
+                <span class="text-yellow-400">📅</span> ML Club Roadmap <span class="text-blue-500">@ GFG BGIEM</span>
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl font-medium text-gray-400 animate-fade-in">
+                Your journey from Python basics to advanced machine learning deployment.
+            </p>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Phase 1: Python Basics & Intermediate -->
+            <section class="card p-6 rounded-2xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-6 text-blue-400 phase-title relative card-header pb-4">
+                    Phase 1: Python Foundations
+                    <span class="block text-xl font-semibold text-gray-300 mt-1">(4 Weeks)</span>
+                </h2>
+                <div class="space-y-6">
+                    <!-- Week 1 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 1: Python Fundamentals</h3>
+                        <p class="text-gray-300 text-sm">Dive into the core building blocks of Python. You'll master variables, data types, and control flow to write your first programs. The mini exercises will help solidify these foundational concepts.</p>
+                    </div>
+                    <!-- Week 2 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 2: Functions & Modules</h3>
+                        <p class="text-gray-300 text-sm">Learn to write modular and reusable code with functions. We'll explore file handling for data persistence and discover how to leverage powerful external modules.</p>
+                    </div>
+                    <!-- Week 3 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 3: Data Structures & OOP</h3>
+                        <p class="text-gray-300 text-sm">Master Python's built-in data structures and get an introduction to Object-Oriented Programming (OOP) to create more structured and scalable applications.</p>
+                    </div>
+                    <!-- Week 4 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 4: Data & Visualization Libraries</h3>
+                        <p class="text-gray-300 text-sm">This week is all about preparing for ML. We'll use NumPy for efficient numerical operations and Pandas for data manipulation, then visualize our findings with Matplotlib and Seaborn.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phase 2: Machine Learning -->
+            <section class="card p-6 rounded-2xl shadow-lg">
+                <h2 class="text-3xl font-bold mb-6 text-blue-400 phase-title relative card-header pb-4">
+                    Phase 2: Machine Learning Core
+                    <span class="block text-xl font-semibold text-gray-300 mt-1">(12 Weeks)</span>
+                </h2>
+                <div class="space-y-6">
+                    <!-- Week 5 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 5: Math & Stats for ML</h3>
+                        <p class="text-gray-300 text-sm">Before the code, we'll build a strong theoretical foundation. Understand the core linear algebra and statistical concepts that power most machine learning algorithms.</p>
+                    </div>
+                    <!-- Week 6 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 6: Intro to ML + Regression</h3>
+                        <p class="text-gray-300 text-sm">Enter the world of Machine Learning! We'll start with supervised learning, focusing on linear regression to predict continuous values and evaluating our first models.</p>
+                    </div>
+                    <!-- Week 7 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 7: Logistic Regression</h3>
+                        <p class="text-gray-300 text-sm">Shift from prediction to classification. Learn how to predict categories (like pass/fail) and understand the key metrics that define a classifier's performance.</p>
+                    </div>
+                    <!-- Week 8 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 8: Decision Trees & Random Forest</h3>
+                        <p class="text-gray-300 text-sm">Discover intuitive tree-based algorithms. We'll explore how they make decisions and learn about ensemble methods like Random Forest to build more robust models.</p>
+                    </div>
+                    <!-- Week 9 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 9: Clustering & Unsupervised ML</h3>
+                        <p class="text-gray-300 text-sm">Go beyond labels! This week focuses on unsupervised learning to find hidden patterns in data. We'll use K-Means for clustering and PCA for dimensionality reduction.</p>
+                    </div>
+                    <!-- Week 10 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 10: Model Improvement & Feature Engineering</h3>
+                        <p class="text-gray-300 text-sm">Learn the art of refining your models. We'll cover essential techniques like data preprocessing, cross-validation, and hyperparameter tuning to boost performance.</p>
+                    </div>
+                    <!-- Week 11 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 11: Neural Networks Basics</h3>
+                        <p class="text-gray-300 text-sm">Take the first step into deep learning. We'll build a simple neural network from scratch, understanding the fundamental concepts of perceptrons and backpropagation.</p>
+                    </div>
+                    <!-- Week 12 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 12: Deep Learning with Keras</h3>
+                        <p class="text-gray-300 text-sm">Transition from theory to practice with a powerful framework. We'll use TensorFlow and Keras to build and train more complex neural networks for tasks like digit recognition.</p>
+                    </div>
+                    <!-- Week 13 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 13: CNN for Computer Vision</h3>
+                        <p class="text-gray-300 text-sm">Explore how machines 'see'. We'll delve into the architecture of Convolutional Neural Networks and apply them to real-world image classification problems.</p>
+                    </div>
+                    <!-- Week 14 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 14: NLP (Natural Language Processing)</h3>
+                        <p class="text-gray-300 text-sm">Uncover the secrets of text data. Learn how to preprocess and analyze human language, building models for tasks like sentiment analysis.</p>
+                    </div>
+                    <!-- Week 15 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 15: ML Deployment</h3>
+                        <p class="text-gray-300 text-sm">Your model isn't finished until it's deployed! Learn how to save your models and build simple web applications to make them accessible to everyone.</p>
+                    </div>
+                    <!-- Week 16 -->
+                    <div class="bg-gray-700 p-4 rounded-xl transition-transform hover:scale-105">
+                        <h3 class="font-bold text-xl text-yellow-400 mb-1">📌 Week 16: Capstone Projects</h3>
+                        <p class="text-gray-300 text-sm">Put all your skills to the test in a real-world capstone project. Choose from a variety of topics to build a complete, end-to-end ML application and showcase your expertise.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Summary Section -->
+        <section class="mt-12 text-center card p-6 rounded-2xl">
+            <h2 class="text-3xl font-bold text-blue-400 mb-4">✅ Summary</h2>
+            <p class="text-lg text-gray-300">
+                This roadmap is designed to take you from a complete beginner to a proficient ML practitioner in just 16 weeks. We'll start with the essential Python foundation and then build upon it with core ML concepts, advanced deep learning topics, and finally, practical deployment skills. Get ready to build some amazing projects!
+            </p>
+        </section>
+
+        <!-- Footer with the requested text -->
+        <footer class="mt-12 text-center text-gray-500 text-sm">
+            <p>Made by Vedant Vashishtha for ML Club</p>
+        </footer>
+    </div>
+</body>
+</html>
